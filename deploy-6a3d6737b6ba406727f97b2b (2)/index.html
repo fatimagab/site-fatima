@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fátima Productions | Artes Digitais</title>
+  <meta name="description" content="Portfólio premium de artes digitais da Fátima Productions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="login-screen" id="loginScreen">
+    <div class="login-panel" aria-labelledby="loginTitle">
+      <img class="login-logo" src="assets/images/logo-Photoroom.png" alt="Fátima Productions">
+      <p class="eyebrow">Acesso reservado</p>
+      <h1 id="loginTitle">Fátima Productions</h1>
+      <form id="loginForm" class="login-form">
+        <label for="username">Usuário</label>
+        <input id="username" name="username" type="text" autocomplete="username" required>
+        <label for="password">Senha</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button type="submit">Entrar</button>
+        <p class="login-error" id="loginError" role="alert"></p>
+      </form>
+      <div class="login-links">
+        <button type="button" id="registerLink">Cadastrar usuário</button>
+        <button type="button" id="forgotLink">Esqueceu a senha?</button>
+      </div>
+      <p class="login-hint" id="loginHint"></p>
+    </div>
+  </div>
+
+  <div class="site-shell" id="siteShell" aria-hidden="true">
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Fátima Productions início">
+        <img src="assets/images/logo-Photoroom.png" alt="Fátima Productions">
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#inicio">Início</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#sobre">Sobre Mim</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </header>
+
+    <button class="floating-cart" type="button" id="floatingCartButton" aria-label="Abrir carrinho">
+      <i class="fa-solid fa-cart-shopping"></i>
+      <span>Carrinho</span>
+      <strong id="floatingCartCount">0</strong>
+    </button>
+
+    <main>
+      <section class="hero section" id="inicio">
+        <div class="hero-content">
+          <p class="eyebrow">Arte digital autoral</p>
+          <h2>Fátima Productions</h2>
+          <p>Composições digitais, pôsteres e retratos com acabamento sofisticado para projetos visuais que precisam parecer exclusivos desde o primeiro olhar.</p>
+          <a class="primary-link" href="#galeria">Ver Galeria</a>
+        </div>
+      </section>
+
+      <section class="section gallery-section" id="galeria">
+        <div class="section-heading">
+          <p class="eyebrow">Coleção disponível</p>
+          <h2>Galeria</h2>
+        </div>
+        <div class="gallery-grid">
+          <article class="art-card" data-id="arte-01" data-name="Alien Romulus" data-price="150" data-image="assets/images/Alien_ Romulus.jpg">
+            <img src="assets/images/Alien_ Romulus.jpg" alt="Alien Romulus">
+            <div><h3>Alien Romulus</h3><p>Poster digital cinematográfico.</p><strong>R$ 150,00</strong></div>
+            <button type="button" class="add-to-cart">Adicionar ao Carrinho</button>
+          </article>
+          <article class="art-card" data-id="arte-02" data-name="Alok" data-price="180" data-image="assets/images/alok.jpg">
+            <img src="assets/images/alok.jpg" alt="Alok">
+            <div><h3>Alok</h3><p>Arte promocional premium.</p><strong>R$ 180,00</strong></div>
+            <button type="button" class="add-to-cart">Adicionar ao Carrinho</button>
+          </article>
+          <article class="art-card" data-id="arte-03" data-name="Como Vender Mais" data-price="120" data-image="assets/images/COMO VENDER MAIS - ARTE FINAL.jpg">
+            <img src="assets/images/COMO VENDER MAIS - ARTE FINAL.jpg" alt="Como Vender Mais">
+            <div><h3>Como Vender Mais</h3><p>Arte final para divulgação.</p><strong>R$ 120,00</strong></div>
+            <button type="button" class="add-to-cart">Adicionar ao Carrinho</button>
+          </article>
+          <article class="art-card" data-id="arte-04" data-name="Movie Poster" data-price="200" data-image="assets/images/MOVIE POSTER - ARTE FINAL.jpg">
+            <img src="assets/images/MOVIE POSTER - ARTE FINAL.jpg" alt="Movie Poster">
+            <div><h3>Movie Poster</h3><p>Poster autoral de impacto.</p><strong>R$ 200,00</strong></div>
+            <button type="button" class="add-to-cart">Adicionar ao Carrinho</button>
+          </article>
+          <article class="art-card" data-id="arte-05" data-name="Prey" data-price="160" data-image="assets/images/PREY.jpg">
+            <img src="assets/images/PREY.jpg" alt="Prey">
+            <div><h3>Prey</h3><p>Composição digital temática.</p><strong>R$ 160,00</strong></div>
+            <button type="button" class="add-to-cart">Adicionar ao Carrinho</button>
+          </article>
+          <article class="art-card" data-id="arte-06" data-name="Rogue State Bloodline" data-price="220" data-image="assets/images/ROGUE STATE BLODLINE.jpg">
+            <img src="assets/images/ROGUE STATE BLODLINE.jpg" alt="Rogue State Bloodline">
+            <div><h3>Rogue State Bloodline</h3><p>Arte de pôster dramático.</p><strong>R$ 220,00</strong></div>
+            <button type="button" class="add-to-cart">Adicionar ao Carrinho</button>
+          </article>
+          <article class="art-card" data-id="arte-07" data-name="Stranger Things" data-price="190" data-image="assets/images/Stranger Things - Poster Pronto.jpg">
+            <img src="assets/images/Stranger Things - Poster Pronto.jpg" alt="Stranger Things">
+            <div><h3>Stranger Things</h3><p>Poster digital estilizado.</p><strong>R$ 190,00</strong></div>
+            <button type="button" class="add-to-cart">Adicionar ao Carrinho</button>
+          </article>
+          <article class="art-card" data-id="arte-08" data-name="Wandinha" data-price="170" data-image="assets/images/WANDINHA - ARTE FINAL.jpg">
+            <img src="assets/images/WANDINHA - ARTE FINAL.jpg" alt="Wandinha">
+            <div><h3>Wandinha</h3><p>Arte final em atmosfera sombria.</p><strong>R$ 170,00</strong></div>
+            <button type="button" class="add-to-cart">Adicionar ao Carrinho</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section about-section" id="sobre">
+        <div class="about-card">
+          <div class="portrait-frame">
+            <img src="assets/images/logo-Photoroom.png" alt="Marca Fátima Productions">
+          </div>
+          <div>
+            <p class="eyebrow">Sobre mim</p>
+            <h2>Design digital com presença visual</h2>
+            <p>Sou Fátima Lins, artista digital focada em criar peças autorais, pôsteres, composições promocionais e identidades visuais com acabamento refinado. Cada arte nasce para comunicar força, estética e profissionalismo.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contato">
+        <div class="contact-panel">
+          <div>
+            <p class="eyebrow">Contato</p>
+            <h2>Solicite uma arte personalizada</h2>
+          </div>
+          <form class="contact-form">
+            <input type="text" name="name" placeholder="Nome" required>
+            <input type="email" name="email" placeholder="E-mail" required>
+            <textarea name="message" rows="5" placeholder="Mensagem" required></textarea>
+            <button type="submit">Enviar Mensagem</button>
+          </form>
+          <div class="social-links" aria-label="Redes sociais">
+            <a href="https://www.instagram.com/fatima.productions_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.behance.net/fatimalins1_" target="_blank" rel="noopener noreferrer" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Fátima Lins | Todos os direitos reservados.</p>
+    </footer>
+
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-label="Carrinho de compras">
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Carrinho</p>
+          <h2>Artes selecionadas</h2>
+        </div>
+        <button type="button" id="closeCart" aria-label="Fechar carrinho"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-footer">
+        <div class="cart-total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+        <div class="pix-payment">
+          <span>Pagamento via PIX</span>
+          <strong id="pixKey">PIX não configurado</strong>
+          <button type="button" class="copy-pix" id="copyPixButton">Copiar PIX</button>
+        </div>
+        <button type="button" class="clear-cart" id="clearCart">Esvaziar carrinho</button>
+        <button type="button" class="checkout" id="checkoutButton">Finalizar Compra</button>
+      </div>
+    </aside>
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
